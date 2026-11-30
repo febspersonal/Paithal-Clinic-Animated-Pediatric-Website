@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" fill="none">
+  <rect width="500" height="600" fill="#EAF2E6"/>
+  <circle cx="250" cy="198" r="95" fill="#E8B99F"/>
+  <path d="M155 196C143 93 211 69 274 83C340 98 366 150 344 222C318 182 284 165 240 169C205 173 180 188 155 196Z" fill="#55463E"/>
+  <path d="M104 600C113 426 166 337 250 337C334 337 387 426 396 600H104Z" fill="#FFFFFF"/>
+  <path d="M186 356L250 430L314 356" stroke="#4E805C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M250 430V600" stroke="#D8E6D2" stroke-width="5"/>
+  <path d="M210 210C222 223 238 229 250 229C262 229 278 223 290 210" stroke="#A75F55" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="216" cy="190" r="6" fill="#3E5144"/><circle cx="284" cy="190" r="6" fill="#3E5144"/>
+  <text x="250" y="545" text-anchor="middle" fill="#4E805C" font-family="Georgia,serif" font-size="25">Dr. Neethu Mohan</text>
+</svg>
